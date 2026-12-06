@@ -80,7 +80,7 @@ The sample log is synthetic and uses reserved documentation IP ranges (RFC 5737)
 python3 -m unittest discover -s tests -v
 ```
 
-Tests run on every push with GitHub Actions (Python 3.9 and 3.12).
+Tests run on every push with GitHub Actions (Python 3.11 and 3.13).
 
 ## Responding to an alert
 - **SUCCESS_AFTER_FAILURES:** treat the account as compromised. Lock it, kill its sessions, rotate its credentials and review what it did (`last`, shell history, new cron jobs, new SSH keys).
